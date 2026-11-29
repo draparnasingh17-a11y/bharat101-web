@@ -81,7 +81,7 @@ export function EditorialSectionPage({section, onNavigate}: EditorialSectionPage
                 {meta.eyebrow}
               </span>
             </div>
-            <h1 className="font-serif text-3xl sm:text-5xl font-bold text-[#FFFFFF] tracking-tight leading-[1.15]">
+            <h1 className="font-serif text-3xl sm:text-5xl font-bold text-[#FFFFFF] tracking-tight leading-[1.2]">
               {meta.title}
             </h1>
             <p className="mt-4 text-base sm:text-lg text-[#FFFFFF]/84 max-w-[66ch] leading-[1.72]">
@@ -103,7 +103,7 @@ export function EditorialSectionPage({section, onNavigate}: EditorialSectionPage
                 <p className="text-xs font-sans font-semibold tracking-[0.2em] uppercase text-[#B38A4A]">
                   SIX-DIMENSION EVALUATION MATRIX
                 </p>
-                <h2 className="mt-2 font-serif text-2xl sm:text-3xl font-bold text-[#102A50] tracking-tight leading-[1.15]">
+                <h2 className="mt-2 font-serif text-2xl sm:text-3xl font-bold text-[#102A50] tracking-tight leading-[1.2]">
                   Official Evaluation Weightage Table
                 </h2>
               </div>
@@ -133,7 +133,7 @@ export function EditorialSectionPage({section, onNavigate}: EditorialSectionPage
                           <td className="py-4 px-5 sm:px-7 font-serif text-sm font-bold text-[#B38A4A] tabular-nums">
                             {row.index}
                           </td>
-                          <td className="py-4 px-4 sm:px-6 text-sm sm:text-[15.5px] font-medium text-[#102A50]">
+                          <td className="py-4 px-4 sm:px-6 text-[15px] sm:text-base font-medium text-[#102A50]">
                             {row.dimension}
                           </td>
                           <td className="py-4 px-5 sm:px-7 text-right">
@@ -173,7 +173,7 @@ export function EditorialSectionPage({section, onNavigate}: EditorialSectionPage
                   <p className="text-xs font-sans font-semibold tracking-[0.2em] uppercase text-[#B38A4A]">
                     END-TO-END GOVERNANCE
                   </p>
-                  <h2 className="mt-2 font-serif text-2xl sm:text-3xl font-bold text-[#102A50] tracking-tight leading-[1.15]">
+                  <h2 className="mt-2 font-serif text-2xl sm:text-3xl font-bold text-[#102A50] tracking-tight leading-[1.2]">
                     8-Step Merit-Based Selection Journey
                   </h2>
                 </div>
@@ -240,7 +240,7 @@ export function EditorialSectionPage({section, onNavigate}: EditorialSectionPage
                 <p className="text-xs font-sans font-semibold tracking-[0.2em] uppercase text-[#B38A4A]">
                   TEN LEADERSHIP PROFILES
                 </p>
-                <h2 className="mt-2 font-serif text-2xl sm:text-3xl font-bold text-[#102A50] tracking-tight leading-[1.15]">
+                <h2 className="mt-2 font-serif text-2xl sm:text-3xl font-bold text-[#102A50] tracking-tight leading-[1.2]">
                   Ten Professional Categories
                 </h2>
               </div>
@@ -271,7 +271,7 @@ export function EditorialSectionPage({section, onNavigate}: EditorialSectionPage
                 <p className="text-xs font-sans font-semibold tracking-[0.2em] uppercase text-[#B38A4A]">
                   BHARAT@2047 FOCUS AREAS
                 </p>
-                <h2 className="mt-2 font-serif text-2xl sm:text-3xl font-bold text-[#102A50] tracking-tight leading-[1.15]">
+                <h2 className="mt-2 font-serif text-2xl sm:text-3xl font-bold text-[#102A50] tracking-tight leading-[1.2]">
                   Eight Future-Building Domains
                 </h2>
               </div>
@@ -328,11 +328,11 @@ export function EditorialSectionPage({section, onNavigate}: EditorialSectionPage
                   <span>2027 EDITION — OFFICIAL PREVIEW</span>
                 </div>
 
-                <h2 className="font-serif text-2xl sm:text-4xl font-bold text-[#102A50] tracking-tight leading-[1.15]">
+                <h2 className="font-serif text-2xl sm:text-4xl font-bold text-[#102A50] tracking-tight leading-[1.2]">
                   2027 Edition — Cohort &amp; Stories Launching Soon
                 </h2>
 
-                <p className="text-[15.5px] text-[#222222]/85 leading-[1.78]">
+                <p className="text-[15.5px] sm:text-base text-[#1E293B] leading-[1.75]">
                   {section === 'xtraordinaires'
                     ? 'In keeping with our strict merit-based verification standards, the official directory of the 101 selected visionaries will be published here only after independent jury evaluation concludes on 05 March 2027.'
                     : 'Long-form profiles, leadership dialogues, institutional essays and archival narratives for the inaugural 2027 Edition Compendium will debut here once the verified cohort is officially announced on 05 March 2027.'}
@@ -405,7 +405,7 @@ export function EditorialSectionPage({section, onNavigate}: EditorialSectionPage
                 <Sparkles className="w-4 h-4" strokeWidth={1.5} aria-hidden="true" />
                 <span>2027 EDITION · ZERO NOMINATION FEES</span>
               </div>
-              <h2 className="font-serif text-xl sm:text-2xl font-bold text-[#FFFFFF] tracking-tight leading-[1.15]">
+              <h2 className="font-serif text-xl sm:text-2xl font-bold text-[#FFFFFF] tracking-tight leading-[1.2]">
                 Be Part of Shaping Bharat@2047™
               </h2>
             </div>

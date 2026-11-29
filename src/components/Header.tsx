@@ -98,7 +98,7 @@ export function Header({currentPage, onNavigate}: HeaderProps) {
           <button
             type="button"
             onClick={() => handleNavClick('home')}
-            className="text-left focus:outline-none focus-visible:ring-1 focus-visible:ring-[#102A50] rounded cursor-pointer shrink-0 max-w-[168px] sm:max-w-none"
+            className="text-left focus:outline-none focus-visible:ring-1 focus-visible:ring-[#102A50] rounded cursor-pointer shrink-0"
             aria-label="BHARAT 101 XTRAORDINAIRES — 2027 EDITION Home"
           >
             <BrandMark size="header" theme="light" />
@@ -169,7 +169,7 @@ export function Header({currentPage, onNavigate}: HeaderProps) {
                       className={`px-2 2xl:px-2.5 py-1.5 rounded-md text-[12px] 2xl:text-[12.5px] font-medium tracking-[0.005em] whitespace-nowrap shrink-0 transition-colors duration-150 cursor-pointer ${
                         isActive
                           ? 'bg-[#102A50] text-[#FFFFFF] font-semibold'
-                          : 'text-[#222222] hover:text-[#102A50] hover:bg-[#F7F5EF]'
+                          : 'text-[#1E293B] hover:text-[#102A50] hover:bg-[#F7F5EF]'
                       }`}
                     >
                       {item.label}

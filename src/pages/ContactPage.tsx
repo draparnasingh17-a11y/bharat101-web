@@ -105,7 +105,7 @@ export function ContactPage({onNavigate}: ContactPageProps) {
                 MANSOPHY · INITIATIVE SECRETARIAT
               </span>
             </div>
-            <h1 className="font-serif text-3xl sm:text-5xl font-bold text-[#FFFFFF] tracking-tight leading-[1.15]">
+            <h1 className="font-serif text-3xl sm:text-5xl font-bold text-[#FFFFFF] tracking-tight leading-[1.2]">
               Connect with BHARAT 101 XTRAORDINAIRES™
             </h1>
             <p className="mt-4 text-base sm:text-lg text-[#FFFFFF]/84 max-w-[64ch] leading-[1.72]">
@@ -128,7 +128,7 @@ export function ContactPage({onNavigate}: ContactPageProps) {
                   <p className="text-xs font-sans font-semibold tracking-[0.2em] uppercase text-[#B38A4A]">
                     OFFICIAL COMMUNICATION DESK
                   </p>
-                  <h2 className="mt-2 font-serif text-2xl sm:text-3xl font-bold text-[#102A50] tracking-tight leading-[1.15]">
+                  <h2 className="mt-2 font-serif text-2xl sm:text-3xl font-bold text-[#102A50] tracking-tight leading-[1.2]">
                     {CONTACT_INFO.brandTitle}
                   </h2>
                   <p className="mt-1.5 font-serif italic text-base text-[#475569]">
@@ -228,7 +228,7 @@ export function ContactPage({onNavigate}: ContactPageProps) {
                   <p className="text-xs font-sans font-semibold tracking-[0.2em] uppercase text-[#B38A4A]">
                     WRITE TO THE SECRETARIAT
                   </p>
-                  <h2 className="mt-2 font-serif text-2xl font-bold text-[#102A50] tracking-tight leading-[1.15]">
+                  <h2 className="mt-2 font-serif text-2xl font-bold text-[#102A50] tracking-tight leading-[1.2]">
                     General Enquiry Form
                   </h2>
                 </div>
@@ -509,10 +509,10 @@ export function ContactPage({onNavigate}: ContactPageProps) {
                 <p className="text-xs font-sans font-semibold tracking-[0.2em] uppercase text-[#B38A4A]">
                   OPTIONAL WIDER MANSOPHY COMMUNITY
                 </p>
-                <h2 className="font-serif text-2xl sm:text-[1.75rem] font-bold text-[#102A50] tracking-tight leading-[1.15]">
+                <h2 className="font-serif text-2xl sm:text-[1.75rem] font-bold text-[#102A50] tracking-tight leading-[1.2]">
                   JOIN THE MANSOPHY LOK — UP EAST WORKING GROUP
                 </h2>
-                <p className="text-sm sm:text-[15px] text-[#222222]/80 max-w-[62ch] leading-relaxed">
+                <p className="text-[15px] sm:text-base text-[#1E293B] max-w-[62ch] leading-relaxed">
                   Connect with thoughtful citizens, regional changemakers, educators and community
                   builders participating in ManSophy’s regional dialogue network.
                 </p>

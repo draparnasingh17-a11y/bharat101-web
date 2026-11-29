@@ -128,7 +128,7 @@ export function FaqAccordion() {
                     aria-labelledby={buttonId}
                     className="px-5 pb-5 sm:px-7 sm:pb-6 pt-0"
                   >
-                    <div className="pl-7 sm:pl-9 pt-1 text-sm sm:text-[15.5px] text-[#222222]/85 leading-[1.78]">
+                    <div className="pl-7 sm:pl-9 pt-1 text-[15px] sm:text-base text-[#1E293B] leading-[1.75]">
                       <p>{item.answer}</p>
                     </div>
                   </div>

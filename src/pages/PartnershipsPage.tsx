@@ -112,7 +112,7 @@ export function PartnershipsPage({onNavigate}: PartnershipsPageProps) {
                 INSTITUTIONAL ALLIANCES · MANSOPHY
               </span>
             </div>
-            <h1 className="font-serif text-3xl sm:text-5xl font-bold text-[#FFFFFF] tracking-tight leading-[1.15]">
+            <h1 className="font-serif text-3xl sm:text-5xl font-bold text-[#FFFFFF] tracking-tight leading-[1.2]">
               Partner with a Vision That Looks Towards 2047
             </h1>
             <p className="mt-4 text-base sm:text-lg text-[#FFFFFF]/84 max-w-[66ch] leading-[1.72]">
@@ -131,7 +131,7 @@ export function PartnershipsPage({onNavigate}: PartnershipsPageProps) {
             <p className="text-xs font-sans font-semibold tracking-[0.2em] uppercase text-[#B38A4A]">
               NINE COLLABORATION TRACKS
             </p>
-            <h2 className="mt-2 font-serif text-2xl sm:text-3xl font-bold text-[#102A50] tracking-tight leading-[1.15]">
+            <h2 className="mt-2 font-serif text-2xl sm:text-3xl font-bold text-[#102A50] tracking-tight leading-[1.2]">
               Proposed Partnership Categories
             </h2>
             <p className="mt-2.5 text-sm sm:text-[15px] text-[#475569] max-w-[66ch]">
@@ -213,7 +213,7 @@ export function PartnershipsPage({onNavigate}: PartnershipsPageProps) {
               <p className="text-xs font-sans font-semibold tracking-[0.2em] uppercase text-[#B38A4A]">
                 DIRECT INSTITUTIONAL DESK
               </p>
-              <h2 className="mt-2 font-serif text-2xl sm:text-3xl font-bold text-[#102A50] tracking-tight leading-[1.15]">
+              <h2 className="mt-2 font-serif text-2xl sm:text-3xl font-bold text-[#102A50] tracking-tight leading-[1.2]">
                 Partnership Enquiry Form
               </h2>
               <p className="mt-2 text-sm text-[#475569]">
@@ -239,7 +239,7 @@ export function PartnershipsPage({onNavigate}: PartnershipsPageProps) {
                     <p className="text-xs font-semibold tracking-[0.2em] uppercase text-[#047857]">
                       PARTNERSHIP SUMMARY PREPARED
                     </p>
-                    <h3 className="mt-1.5 font-serif text-xl sm:text-2xl font-bold text-[#102A50] tracking-tight leading-[1.15]">
+                    <h3 className="mt-1.5 font-serif text-xl sm:text-2xl font-bold text-[#102A50] tracking-tight leading-[1.2]">
                       Thank you for your interest in partnering with BHARAT 101 XTRAORDINAIRES™.
                     </h3>
                     <p className="mt-2 text-sm text-[#222222]/85 leading-relaxed">

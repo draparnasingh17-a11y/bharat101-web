@@ -27,7 +27,7 @@ export function FaqsPage({onNavigate}: FaqsPageProps) {
                 2027 EDITION · INFORMATION DESK
               </span>
             </div>
-            <h1 className="font-serif text-3xl sm:text-5xl font-bold text-[#FFFFFF] tracking-tight leading-[1.15]">
+            <h1 className="font-serif text-3xl sm:text-5xl font-bold text-[#FFFFFF] tracking-tight leading-[1.2]">
               Frequently Asked Questions
             </h1>
             <p className="mt-4 text-base sm:text-lg text-[#FFFFFF]/84 max-w-[64ch] leading-[1.72]">
@@ -48,7 +48,7 @@ export function FaqsPage({onNavigate}: FaqsPageProps) {
               <p className="text-xs font-sans font-semibold tracking-[0.2em] uppercase text-[#B38A4A]">
                 STILL HAVE A QUESTION?
               </p>
-              <p className="mt-2 font-serif text-xl sm:text-2xl font-bold text-[#FFFFFF] tracking-tight leading-[1.15]">
+              <p className="mt-2 font-serif text-xl sm:text-2xl font-bold text-[#FFFFFF] tracking-tight leading-[1.2]">
                 Reach the BHARAT 101 XTRAORDINAIRES™ Secretariat
               </p>
             </div>

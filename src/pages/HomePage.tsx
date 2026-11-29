@@ -244,22 +244,28 @@ export function HomePage({onNavigate}: HomePageProps) {
         <div className="relative z-20 max-w-[1400px] mx-auto px-5 sm:px-8 lg:px-10 pt-14 sm:pt-14 lg:pt-14 pb-0">
           <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-4 items-end">
             {/* LEFT COLUMN: Brand Title, Headline, Tagline, Paragraph, Dual CTAs & Explore Link */}
-            <div className="lg:col-span-5 xl:col-span-5 lg:pl-14 xl:pl-20 pt-6 sm:pt-4 lg:pt-2 pb-2 lg:pb-24 xl:pb-28">
-              <BrandMark size="hero" theme="light" />
+            <div className="lg:col-span-5 xl:col-span-5 lg:pl-14 xl:pl-20 pt-5 sm:pt-4 lg:pt-2 pb-2 lg:pb-24 xl:pb-28">
+              <div className="flex justify-start">
+                <BrandMark size="hero" theme="light" />
+              </div>
 
-              <h1 className="mt-6 font-serif font-bold text-[1.45rem] sm:text-[1.65rem] xl:text-[1.8rem] text-[#102A50] tracking-tight leading-[1.15] uppercase">
-                101 INDIAN VISIONARIES INFLUENCING,
-                <br className="hidden sm:inline" /> SHAPING &amp; BUILDING{' '}
-                <span className="normal-case font-serif italic font-bold text-[#B38A4A] whitespace-nowrap">
-                  Bharat@2047™
+              <h1 className="mt-7 font-serif font-bold text-[#102A50] tracking-tight leading-[1.2]">
+                <span className="block text-[1.42rem] sm:text-[1.68rem] xl:text-[1.85rem] uppercase tracking-[0.01em]">
+                  101 Indian Visionaries
+                </span>
+                <span className="block mt-1 text-[1.26rem] sm:text-[1.5rem] xl:text-[1.64rem] uppercase tracking-[0.01em] text-[#102A50]">
+                  Influencing, Shaping &amp; Building{' '}
+                  <span className="inline-block normal-case font-serif italic font-bold text-[1.45rem] sm:text-[1.72rem] xl:text-[1.88rem] text-[#B38A4A] whitespace-nowrap tracking-tight">
+                    Bharat@2047™
+                  </span>
                 </span>
               </h1>
 
-              <p className="mt-3 font-serif italic font-semibold text-[15px] sm:text-[16.5px] text-[#102A50]/90 leading-snug">
+              <p className="mt-4 font-serif italic font-semibold text-[16px] sm:text-[17px] text-[#102A50] leading-[1.45]">
                 Inspiring Stories. Innovative Ventures. Impacting Humanity.
               </p>
 
-              <p className="mt-3.5 text-[14.5px] sm:text-[15px] text-[#222222]/85 leading-[1.68] max-w-[46ch]">
+              <p className="mt-3.5 text-[15.5px] sm:text-[16px] font-normal text-[#1E293B] leading-[1.72] max-w-[48ch]">
                 A national initiative to discover, recognise and connect extraordinary Indians whose
                 work, ideas and leadership are helping build a future-ready Bharat.
               </p>

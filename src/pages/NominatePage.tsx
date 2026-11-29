@@ -248,7 +248,7 @@ export function NominatePage({onNavigate, initialMode = 'self'}: NominatePagePro
                 2027 EDITION · OFFICIAL NOMINATION PORTAL
               </span>
             </div>
-            <h1 className="font-serif text-3xl sm:text-5xl font-bold text-[#FFFFFF] tracking-tight leading-[1.15]">
+            <h1 className="font-serif text-3xl sm:text-5xl font-bold text-[#FFFFFF] tracking-tight leading-[1.2]">
               {isSelf ? 'Nominate Yourself' : 'Endorse a Visionary'}
             </h1>
             <p className="mt-4 text-base sm:text-lg text-[#FFFFFF]/84 max-w-[64ch] leading-[1.72]">
@@ -297,13 +297,13 @@ export function NominatePage({onNavigate, initialMode = 'self'}: NominatePagePro
                 </span>
               </div>
 
-              <h2 className="mt-4 font-serif text-2xl sm:text-4xl font-bold text-[#102A50] tracking-tight leading-[1.15]">
+              <h2 className="mt-4 font-serif text-2xl sm:text-4xl font-bold text-[#102A50] tracking-tight leading-[1.2]">
                 Your nomination has been received!
               </h2>
 
               <p
                 data-testid="confirmation-exact-message"
-                className="mt-4 text-[15.5px] sm:text-base text-[#222222] leading-[1.78]"
+                className="mt-4 text-[15.5px] sm:text-base text-[#1E293B] leading-[1.75]"
               >
                 Your nomination has been received! Thank you for contributing to the discovery of
                 extraordinary Indians who are influencing, shaping and building Bharat@2047.
@@ -517,7 +517,7 @@ export function NominatePage({onNavigate, initialMode = 'self'}: NominatePagePro
                     <p className="text-xs font-sans font-semibold tracking-[0.2em] uppercase text-[#B38A4A]">
                       SECTION 01 · THIRD-PARTY ENDORSEMENT
                     </p>
-                    <h2 className="mt-2 font-serif text-2xl sm:text-[1.7rem] font-bold text-[#102A50] tracking-tight leading-[1.15]">
+                    <h2 className="mt-2 font-serif text-2xl sm:text-[1.7rem] font-bold text-[#102A50] tracking-tight leading-[1.2]">
                       Endorser Details
                     </h2>
                     <p className="mt-1.5 text-sm text-[#475569]">
@@ -703,7 +703,7 @@ export function NominatePage({onNavigate, initialMode = 'self'}: NominatePagePro
                   <p className="text-xs font-sans font-semibold tracking-[0.2em] uppercase text-[#B38A4A]">
                     {isSelf ? 'SECTION 01 · SELF-NOMINEE PROFILE' : 'SECTION 02 · NOMINEE PROFILE'}
                   </p>
-                  <h2 className="mt-2 font-serif text-2xl sm:text-[1.7rem] font-bold text-[#102A50] tracking-tight leading-[1.15]">
+                  <h2 className="mt-2 font-serif text-2xl sm:text-[1.7rem] font-bold text-[#102A50] tracking-tight leading-[1.2]">
                     {isSelf ? 'Your Details (Self-Nomination)' : 'Nominee Details'}
                   </h2>
                   <p className="mt-1.5 text-sm text-[#475569]">
@@ -884,7 +884,7 @@ export function NominatePage({onNavigate, initialMode = 'self'}: NominatePagePro
                   <p className="text-xs font-sans font-semibold tracking-[0.2em] uppercase text-[#B38A4A]">
                     DOMAIN CLASSIFICATION
                   </p>
-                  <h2 className="mt-2 font-serif text-2xl sm:text-[1.7rem] font-bold text-[#102A50] tracking-tight leading-[1.15]">
+                  <h2 className="mt-2 font-serif text-2xl sm:text-[1.7rem] font-bold text-[#102A50] tracking-tight leading-[1.2]">
                     Area of Contribution <span className="text-[#991B1B]">*</span>
                   </h2>
                   <p className="mt-1.5 text-sm text-[#475569]">
@@ -933,7 +933,7 @@ export function NominatePage({onNavigate, initialMode = 'self'}: NominatePagePro
                   <p className="text-xs font-sans font-semibold tracking-[0.2em] uppercase text-[#B38A4A]">
                     NARRATIVE &amp; FUTURE RELEVANCE
                   </p>
-                  <h2 className="mt-2 font-serif text-2xl sm:text-[1.7rem] font-bold text-[#102A50] tracking-tight leading-[1.15]">
+                  <h2 className="mt-2 font-serif text-2xl sm:text-[1.7rem] font-bold text-[#102A50] tracking-tight leading-[1.2]">
                     The Extraordinary Story &amp; Vision for Bharat@2047{' '}
                     <span className="text-[#991B1B]">*</span>
                   </h2>
@@ -1010,7 +1010,7 @@ export function NominatePage({onNavigate, initialMode = 'self'}: NominatePagePro
                   <p className="text-xs font-sans font-semibold tracking-[0.2em] uppercase text-[#B38A4A]">
                     VERIFICATION DOSSIER
                   </p>
-                  <h2 className="mt-2 font-serif text-2xl sm:text-[1.7rem] font-bold text-[#102A50] tracking-tight leading-[1.15]">
+                  <h2 className="mt-2 font-serif text-2xl sm:text-[1.7rem] font-bold text-[#102A50] tracking-tight leading-[1.2]">
                     Supporting Evidence
                   </h2>
                   <p className="mt-1.5 text-sm text-[#475569]">
@@ -1154,7 +1154,7 @@ export function NominatePage({onNavigate, initialMode = 'self'}: NominatePagePro
                   <p className="text-xs font-sans font-semibold tracking-[0.2em] uppercase text-[#B38A4A]">
                     GOVERNANCE &amp; INTEGRITY
                   </p>
-                  <h2 className="mt-2 font-serif text-2xl sm:text-[1.7rem] font-bold text-[#102A50] tracking-tight leading-[1.15]">
+                  <h2 className="mt-2 font-serif text-2xl sm:text-[1.7rem] font-bold text-[#102A50] tracking-tight leading-[1.2]">
                     Declarations <span className="text-[#991B1B]">*</span>
                   </h2>
                 </div>
@@ -1178,7 +1178,7 @@ export function NominatePage({onNavigate, initialMode = 'self'}: NominatePagePro
                         onChange={(e) => updateField('declarationGoodFaith', e.target.checked)}
                         className="mt-1 w-4 h-4 accent-[#102A50] shrink-0"
                       />
-                      <span className="text-sm sm:text-[15px] text-[#222222] leading-relaxed">
+                      <span className="text-[15px] sm:text-base text-[#1E293B] leading-relaxed">
                         <strong className="font-semibold text-[#102A50]">
                           {isSelf ? 'Good-faith declaration:' : 'Endorser declaration:'}
                         </strong>{' '}
@@ -1212,7 +1212,7 @@ export function NominatePage({onNavigate, initialMode = 'self'}: NominatePagePro
                         onChange={(e) => updateField('declarationConsent', e.target.checked)}
                         className="mt-1 w-4 h-4 accent-[#102A50] shrink-0"
                       />
-                      <span className="text-sm sm:text-[15px] text-[#222222] leading-relaxed">
+                      <span className="text-[15px] sm:text-base text-[#1E293B] leading-relaxed">
                         <strong className="font-semibold text-[#102A50]">
                           {isSelf ? 'Verification & documentation consent:' : 'Nominee consent:'}
                         </strong>{' '}
@@ -1246,7 +1246,7 @@ export function NominatePage({onNavigate, initialMode = 'self'}: NominatePagePro
                         onChange={(e) => updateField('declarationNoGuarantee', e.target.checked)}
                         className="mt-1 w-4 h-4 accent-[#102A50] shrink-0"
                       />
-                      <span className="text-sm sm:text-[15px] text-[#222222] leading-relaxed">
+                      <span className="text-[15px] sm:text-base text-[#1E293B] leading-relaxed">
                         <strong className="font-semibold text-[#102A50]">
                           Merit &amp; zero-fee acknowledgement:
                         </strong>{' '}

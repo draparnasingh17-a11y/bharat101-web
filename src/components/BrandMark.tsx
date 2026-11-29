@@ -1,3 +1,7 @@
+// Official uploaded transparent PNG brand logo (Navbar, Hero, and Footer):
+export const BRAND_LOGO_URL =
+  '/assets/aistudio/file_00000000f31482119a572a842224fb61_a611f215.png';
+
 interface BrandMarkProps {
   size?: 'header' | 'hero' | 'footer';
   theme?: 'light' | 'dark';
@@ -5,10 +9,10 @@ interface BrandMarkProps {
 }
 
 /**
- * 24-spoke Ashoka Chakra emblem styled to serve as the "0" inside "101".
+ * Crisp 24-spoke Ashoka Chakra emblem centered optically as the "0" inside "101".
  */
 function AshokaZeroChakra({
-  className = 'w-6 h-6',
+  className = 'w-[0.76em] h-[0.76em]',
   strokeColor = '#102A50',
 }: {
   className?: string;
@@ -20,20 +24,20 @@ function AshokaZeroChakra({
       viewBox="0 0 64 64"
       fill="none"
       aria-hidden="true"
-      className={`inline-block align-middle ${className}`}
+      className={`inline-block shrink-0 ${className}`}
     >
-      <circle cx="32" cy="32" r="28" stroke={strokeColor} strokeWidth="3.6" />
-      <circle cx="32" cy="32" r="23.2" stroke={strokeColor} strokeWidth="1.2" opacity="0.8" />
-      <circle cx="32" cy="32" r="5.5" fill={strokeColor} />
+      <circle cx="32" cy="32" r="27.5" stroke={strokeColor} strokeWidth="3.6" />
+      <circle cx="32" cy="32" r="22.8" stroke={strokeColor} strokeWidth="1.2" opacity="0.85" />
+      <circle cx="32" cy="32" r="5.2" fill={strokeColor} />
       {spokes.map((angle) => (
         <line
           key={angle}
           x1="32"
-          y1="8.8"
+          y1="9.2"
           x2="32"
-          y2="26.5"
+          y2="26.8"
           stroke={strokeColor}
-          strokeWidth="1.65"
+          strokeWidth="1.6"
           strokeLinecap="round"
           transform={`rotate(${angle} 32 32)`}
         />
@@ -42,162 +46,165 @@ function AshokaZeroChakra({
   );
 }
 
-/**
- * Sweeping antique gold calligraphic "X" matching the Bharat 101 Xtraordinaires mockup emblem.
- */
-function SweepingGoldX({className = 'w-7 h-7'}: {className?: string}) {
-  return (
-    <svg
-      viewBox="0 0 64 64"
-      fill="none"
-      aria-hidden="true"
-      className={`inline-block shrink-0 ${className}`}
-    >
-      <defs>
-        <linearGradient id="goldSweepGrad" x1="6" y1="6" x2="58" y2="58" gradientUnits="userSpaceOnUse">
-          <stop offset="0%" stopColor="#DFBA63" />
-          <stop offset="48%" stopColor="#B38A4A" />
-          <stop offset="100%" stopColor="#8E682B" />
-        </linearGradient>
-      </defs>
-      {/* Primary thick descending stroke */}
-      <path
-        d="M11 10 C18 12, 23 19, 32 33 C40 46, 46 54, 55 56 L45 58 C38 55, 33 46, 25 34 C18 22, 13 15, 7 12 Z"
-        fill="url(#goldSweepGrad)"
-      />
-      {/* Graceful ascending golden ribbon slash */}
-      <path
-        d="M57 5 C46 15, 36 27, 25 40 C17 49, 10 55, 4 59 C11 57, 19 51, 29 41 C40 30, 50 18, 60 8 Z"
-        fill="url(#goldSweepGrad)"
-      />
-      {/* Delicate gold serif accents */}
-      <path
-        d="M9 11 L20 11 M42 56 L55 56"
-        stroke="#B38A4A"
-        strokeWidth="2.2"
-        strokeLinecap="round"
-      />
-    </svg>
-  );
-}
-
 export function BrandMark({size = 'header', theme = 'light', className = ''}: BrandMarkProps) {
   const isDark = theme === 'dark';
-  const primaryText = isDark ? 'text-[#FFFFFF]' : 'text-[#102A50]';
-  const chakraColor = isDark ? '#E2C275' : '#102A50';
-  const goldText = isDark ? 'text-[#E0BE6F]' : 'text-[#A87D36]';
-  const editionText = isDark ? 'text-[#FFFFFF]/80' : 'text-[#102A50]';
-  const ruleBg = isDark ? 'bg-[#E0BE6F]/55' : 'bg-[#B38A4A]/60';
+  const isHero = size === 'hero';
+  const isFooter = size === 'footer';
 
-  if (size === 'hero') {
+  if (BRAND_LOGO_URL.trim()) {
+    const imgSizeClass = isHero
+      ? 'w-full max-w-[290px] sm:max-w-[370px] lg:max-w-[430px] h-auto'
+      : isFooter
+        ? 'h-11 sm:h-12 w-auto'
+        : 'h-9 sm:h-11 xl:h-[52px] w-auto';
+
     return (
-      <div className={`inline-flex flex-col select-none ${className}`} aria-label="BHARAT 101 XTRAORDINAIRES — 2027 EDITION">
-        <div className="flex items-start gap-0.5 sm:gap-1">
-          <SweepingGoldX className="w-12 h-12 sm:w-16 sm:h-16 md:w-[74px] md:h-[74px] -mt-1 sm:mt-2 -mr-2 sm:-mr-3" />
-          <div className="flex flex-col">
-            <div className="flex items-center gap-1.5 sm:gap-2 leading-none">
-              <span
-                className={`font-serif font-bold tracking-[0.03em] text-[2rem] sm:text-[2.75rem] lg:text-[3.05rem] ${primaryText}`}
-              >
-                BHARAT
-              </span>
-              <span className="inline-flex items-center font-serif font-bold text-[2.05rem] sm:text-[2.85rem] lg:text-[3.15rem] leading-none">
-                <span className="bg-gradient-to-b from-[#CFA64D] via-[#B38A4A] to-[#8C6426] bg-clip-text text-transparent">
-                  1
-                </span>
-                <AshokaZeroChakra
-                  className="w-[30px] h-[30px] sm:w-[40px] sm:h-[40px] lg:w-[44px] lg:h-[44px] mx-[1px] -mt-0.5"
-                  strokeColor={chakraColor}
-                />
-                <span className="bg-gradient-to-b from-[#CFA64D] via-[#B38A4A] to-[#8C6426] bg-clip-text text-transparent">
-                  1
-                </span>
-              </span>
-            </div>
+      <div
+        data-testid={`brand-mark-${size}`}
+        className={`inline-flex items-center select-none ${
+          isDark
+            ? 'bg-[#FFFFFF] px-4 py-2.5 rounded-lg border border-[#B38A4A]/35'
+            : 'bg-transparent'
+        } ${className}`}
+      >
+        <img
+          src={BRAND_LOGO_URL}
+          alt="BHARAT 101 XTRAORDINAIRES — 2027 EDITION"
+          referrerPolicy="no-referrer"
+          className={`${imgSizeClass} object-contain bg-transparent border-0 shadow-none block`}
+        />
+      </div>
+    );
+  }
 
-            <div className="flex items-start leading-none -mt-0.5 sm:-mt-1 pl-1">
-              <span className="font-serif font-bold tracking-[0.035em] text-[1.48rem] sm:text-[2.05rem] lg:text-[2.3rem] bg-gradient-to-b from-[#C79C43] via-[#AD8136] to-[#875F22] bg-clip-text text-transparent">
-                TRAORDINAIRES
-              </span>
-              <span className={`font-sans font-bold text-[9px] sm:text-[11px] ml-0.5 mt-0.5 ${primaryText}`}>
-                ™
-              </span>
-            </div>
+  const primaryText = isDark ? 'text-[#FFFFFF]' : 'text-[#102A50]';
+  const goldText = isDark ? 'text-[#E0BE6F]' : 'text-[#B38A4A]';
+  const chakraColor = isDark ? '#E0BE6F' : '#102A50';
+  const editionText = isDark ? 'text-[#FFFFFF]/82' : 'text-[#102A50]/85';
+  const ruleBg = isDark ? 'bg-[#E0BE6F]/55' : 'bg-[#B38A4A]/65';
 
-            <div className="mt-1.5 sm:mt-2 flex items-center gap-2.5 pl-1">
-              <span className={`h-[1.5px] flex-1 max-w-[68px] ${ruleBg}`} aria-hidden="true" />
-              <span
-                className={`font-sans font-bold tracking-[0.22em] text-[10px] sm:text-[12px] uppercase whitespace-nowrap ${editionText}`}
-              >
-                2027 EDITION
-              </span>
-              <span className={`h-[1.5px] flex-1 max-w-[68px] ${ruleBg}`} aria-hidden="true" />
-            </div>
-          </div>
+  if (isHero) {
+    return (
+      <div
+        data-testid="brand-mark-hero"
+        className={`inline-flex flex-col items-center text-center select-none ${className}`}
+        aria-label="BHARAT 101 XTRAORDINAIRES — 2027 EDITION"
+      >
+        {/* Line 1: BHARAT 101 */}
+        <div className="flex items-center justify-center gap-2 sm:gap-2.5 leading-none">
+          <span
+            className={`font-brand font-bold tracking-[0.06em] text-[2rem] sm:text-[2.6rem] lg:text-[2.95rem] ${primaryText}`}
+          >
+            BHARAT
+          </span>
+          <span
+            aria-label="101"
+            className={`inline-flex items-center justify-center font-brand font-bold text-[2rem] sm:text-[2.6rem] lg:text-[2.95rem] leading-none ${goldText}`}
+          >
+            <span>1</span>
+            <AshokaZeroChakra
+              className="w-[0.76em] h-[0.76em] mx-[0.04em] -translate-y-[0.03em]"
+              strokeColor={chakraColor}
+            />
+            <span>1</span>
+          </span>
+        </div>
+
+        {/* Line 2: XTRAORDINAIRES™ (Unbroken, properly aligned) */}
+        <div className="mt-1.5 sm:mt-2 flex items-start justify-center leading-none">
+          <span
+            className={`font-brand font-bold tracking-[0.08em] text-[1.15rem] sm:text-[1.48rem] lg:text-[1.68rem] ${goldText}`}
+          >
+            XTRAORDINAIRES
+          </span>
+          <span
+            className={`font-inter font-bold text-[9px] sm:text-[11px] ml-0.5 -mt-0.5 ${primaryText}`}
+          >
+            ™
+          </span>
+        </div>
+
+        {/* Line 3: — 2027 EDITION — */}
+        <div className="mt-2.5 sm:mt-3 w-full flex items-center justify-center gap-3">
+          <span className={`h-px flex-1 max-w-[64px] ${ruleBg}`} aria-hidden="true" />
+          <span
+            className={`font-inter font-semibold tracking-[0.26em] text-[10px] sm:text-[11.5px] uppercase whitespace-nowrap ${editionText}`}
+          >
+            2027 EDITION
+          </span>
+          <span className={`h-px flex-1 max-w-[64px] ${ruleBg}`} aria-hidden="true" />
         </div>
       </div>
     );
   }
 
-  const isFooter = size === 'footer';
-
   return (
     <div
-      className={`inline-flex items-start select-none ${className}`}
+      data-testid={`brand-mark-${size}`}
+      className={`inline-flex flex-col items-center text-center select-none ${className}`}
       aria-label="BHARAT 101 XTRAORDINAIRES — 2027 EDITION"
     >
-      <SweepingGoldX
-        className={
-          isFooter
-            ? 'w-9 h-9 mt-1 -mr-1.5'
-            : 'w-7 h-7 sm:w-8 sm:h-8 mt-1 -mr-1.5'
-        }
-      />
-      <div className="flex flex-col leading-none">
-        <div className="flex items-center gap-1">
-          <span
-            className={`font-serif font-bold tracking-[0.025em] ${
-              isFooter ? 'text-[1.2rem]' : 'text-[1.02rem] sm:text-[1.12rem]'
-            } ${primaryText}`}
-          >
-            BHARAT
-          </span>
-          <span
-            className={`inline-flex items-center font-serif font-bold ${
-              isFooter ? 'text-[1.22rem]' : 'text-[1.05rem] sm:text-[1.15rem]'
-            }`}
-          >
-            <span className={goldText}>1</span>
-            <AshokaZeroChakra
-              className={
-                isFooter ? 'w-[17px] h-[17px] mx-[1px]' : 'w-[15px] h-[15px] sm:w-[16px] sm:h-[16px] mx-[0.5px]'
-              }
-              strokeColor={chakraColor}
-            />
-            <span className={goldText}>1</span>
-          </span>
-        </div>
-        <div className="flex items-start -mt-[1px] pl-0.5">
-          <span
-            className={`font-serif font-bold tracking-[0.03em] ${
-              isFooter ? 'text-[0.88rem]' : 'text-[0.76rem] sm:text-[0.82rem]'
-            } ${goldText}`}
-          >
-            TRAORDINAIRES
-          </span>
-          <span className={`font-sans font-bold text-[7px] ml-0.5 ${primaryText}`}>™</span>
-        </div>
-        <div className="mt-1 flex items-center gap-1.5 pl-0.5">
-          <span className={`h-px w-4 sm:w-5 ${ruleBg}`} aria-hidden="true" />
-          <span
-            className={`font-sans font-bold tracking-[0.18em] uppercase whitespace-nowrap ${
-              isFooter ? 'text-[8.5px]' : 'text-[7.5px] sm:text-[8px]'
-            } ${editionText}`}
-          >
-            2027 EDITION
-          </span>
-          <span className={`h-px w-4 sm:w-5 ${ruleBg}`} aria-hidden="true" />
-        </div>
+      {/* Line 1: BHARAT 101 */}
+      <div className="flex items-center justify-center gap-1 sm:gap-1.5 leading-none">
+        <span
+          className={`font-brand font-bold tracking-[0.055em] ${
+            isFooter ? 'text-[1.28rem]' : 'text-[1.02rem] sm:text-[1.18rem]'
+          } ${primaryText}`}
+        >
+          BHARAT
+        </span>
+        <span
+          aria-label="101"
+          className={`inline-flex items-center justify-center font-brand font-bold leading-none ${
+            isFooter ? 'text-[1.28rem]' : 'text-[1.02rem] sm:text-[1.18rem]'
+          } ${goldText}`}
+        >
+          <span>1</span>
+          <AshokaZeroChakra
+            className="w-[0.76em] h-[0.76em] mx-[0.04em] -translate-y-[0.03em]"
+            strokeColor={chakraColor}
+          />
+          <span>1</span>
+        </span>
+      </div>
+
+      {/* Line 2: XTRAORDINAIRES™ (Unbroken, properly aligned) */}
+      <div className={`${isFooter ? 'mt-1' : 'mt-[3px]'} flex items-start justify-center leading-none`}>
+        <span
+          className={`font-brand font-bold tracking-[0.08em] ${
+            isFooter ? 'text-[0.72rem]' : 'text-[0.58rem] sm:text-[0.67rem]'
+          } ${goldText}`}
+        >
+          XTRAORDINAIRES
+        </span>
+        <span
+          className={`font-inter font-bold ${
+            isFooter ? 'text-[7.5px]' : 'text-[6.5px] sm:text-[7px]'
+          } ml-0.5 -mt-[1px] ${primaryText}`}
+        >
+          ™
+        </span>
+      </div>
+
+      {/* Line 3: — 2027 EDITION — */}
+      <div
+        className={`${isFooter ? 'mt-1.5' : 'mt-1'} w-full flex items-center justify-center gap-1.5`}
+      >
+        <span
+          className={`h-px flex-1 ${isFooter ? 'max-w-[32px]' : 'max-w-[20px] sm:max-w-[26px]'} ${ruleBg}`}
+          aria-hidden="true"
+        />
+        <span
+          className={`font-inter font-semibold tracking-[0.22em] uppercase whitespace-nowrap ${
+            isFooter ? 'text-[8.5px]' : 'text-[7px] sm:text-[8px]'
+          } ${editionText}`}
+        >
+          2027 EDITION
+        </span>
+        <span
+          className={`h-px flex-1 ${isFooter ? 'max-w-[32px]' : 'max-w-[20px] sm:max-w-[26px]'} ${ruleBg}`}
+          aria-hidden="true"
+        />
       </div>
     </div>
   );
