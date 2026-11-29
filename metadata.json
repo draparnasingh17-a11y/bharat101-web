@@ -1,0 +1,6 @@
+{
+  "name": "भारत 101 XTRAORDINAIRES — 2027 Edition",
+  "description": "A national initiative by MANSOPHY to discover, recognise, document and connect 101 Indian visionaries influencing, shaping and building Bharat@2047.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
