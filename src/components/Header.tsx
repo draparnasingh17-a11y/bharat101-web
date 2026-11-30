@@ -152,11 +152,11 @@ export function Header({currentPage, onNavigate}: HeaderProps) {
               </div>
             </div>
 
-            {/* Center 10 Navigation Links + Right Solid Gold CTA */}
-            <div className="flex items-center justify-end gap-2 2xl:gap-3 w-full">
+            {/* Center 11 Navigation Links + Right Solid Gold CTA */}
+            <div className="flex items-center justify-end gap-1.5 2xl:gap-2.5 w-full">
               <nav
                 aria-label="Primary Navigation"
-                className="flex items-center gap-0.5 2xl:gap-1"
+                className="flex items-center gap-0.5"
               >
                 {PRIMARY_NAV_ITEMS.map((item) => {
                   const isActive = currentPage === item.id;
@@ -166,7 +166,7 @@ export function Header({currentPage, onNavigate}: HeaderProps) {
                       type="button"
                       onClick={() => handleNavClick(item.id)}
                       aria-current={isActive ? 'page' : undefined}
-                      className={`px-2 2xl:px-2.5 py-1.5 rounded-md text-[12px] 2xl:text-[12.5px] font-medium tracking-[0.005em] whitespace-nowrap shrink-0 transition-colors duration-150 cursor-pointer ${
+                      className={`px-1.5 2xl:px-2 py-1.5 rounded-md text-[11.5px] 2xl:text-[12px] font-medium tracking-[0.005em] whitespace-nowrap shrink-0 transition-colors duration-150 cursor-pointer ${
                         isActive
                           ? 'bg-[#102A50] text-[#FFFFFF] font-semibold'
                           : 'text-[#1E293B] hover:text-[#102A50] hover:bg-[#F7F5EF]'
@@ -182,7 +182,7 @@ export function Header({currentPage, onNavigate}: HeaderProps) {
                 type="button"
                 onClick={() => handleNavClick('nominate', 'endorse')}
                 data-testid="header-nominate-cta"
-                className="group inline-flex items-center justify-center gap-1.5 px-4 py-1.5 rounded-full bg-[#B38A4A] hover:bg-[#9B753B] text-[#FFFFFF] text-[12px] 2xl:text-[12.5px] font-semibold whitespace-nowrap shrink-0 transition-colors duration-150 cursor-pointer"
+                className="group inline-flex items-center justify-center gap-1.5 px-3.5 2xl:px-4 py-1.5 rounded-full bg-[#B38A4A] hover:bg-[#9B753B] text-[#FFFFFF] text-[11.5px] 2xl:text-[12px] font-semibold whitespace-nowrap shrink-0 transition-colors duration-150 cursor-pointer"
               >
                 <span>Nominate Now</span>
                 <ArrowRight

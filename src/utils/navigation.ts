@@ -5,6 +5,7 @@ export type PageId =
   | 'guidelines'
   | 'selection-framework'
   | 'xtraordinaires'
+  | 'top-nominations'
   | 'stories'
   | 'opportunities'
   | 'partnerships'
@@ -29,6 +30,7 @@ export const PRIMARY_NAV_ITEMS: readonly NavItem[] = [
   {id: 'guidelines', label: 'Guidelines'},
   {id: 'selection-framework', label: 'Selection Framework'},
   {id: 'xtraordinaires', label: 'The Xtraordinaires'},
+  {id: 'top-nominations', label: 'Top Nominations'},
   {id: 'stories', label: 'Stories & Insights'},
   {id: 'opportunities', label: 'The Collective'},
   {id: 'partnerships', label: 'Partnerships'},
@@ -40,6 +42,7 @@ export const FOOTER_QUICK_LINKS: readonly NavItem[] = [
   {id: 'about', label: 'About'},
   {id: 'who-we-seek', label: 'Who We Seek'},
   {id: 'guidelines', label: 'Guidelines'},
+  {id: 'top-nominations', label: 'Top Nominations'},
   {id: 'opportunities', label: 'The Collective'},
   {id: 'faqs', label: 'FAQs'},
   {id: 'contact', label: 'Contact'},
@@ -58,6 +61,7 @@ const VALID_PAGE_IDS = new Set<string>([
   'guidelines',
   'selection-framework',
   'xtraordinaires',
+  'top-nominations',
   'stories',
   'opportunities',
   'partnerships',
@@ -75,6 +79,7 @@ export const PAGE_TITLES: Record<PageId, string> = {
   guidelines: 'Nomination Guidelines | BHARAT 101 XTRAORDINAIRES™ — 2027 Edition',
   'selection-framework': 'Selection Framework | BHARAT 101 XTRAORDINAIRES™ — 2027 Edition',
   xtraordinaires: 'The Xtraordinaires | BHARAT 101 XTRAORDINAIRES™ — 2027 Edition',
+  'top-nominations': 'Our Top Nominations for 2027 | BHARAT 101 XTRAORDINAIRES™ — 2027 Edition',
   stories: 'Stories & Insights | BHARAT 101 XTRAORDINAIRES™ — 2027 Edition',
   opportunities: 'The Collective & Opportunities | BHARAT 101 XTRAORDINAIRES™ — 2027 Edition',
   partnerships: 'Partnerships | BHARAT 101 XTRAORDINAIRES™ — 2027 Edition',

@@ -11,6 +11,7 @@ import {HomePage} from './pages/HomePage';
 import {NominatePage} from './pages/NominatePage';
 import {OpportunitiesPage} from './pages/OpportunitiesPage';
 import {PartnershipsPage} from './pages/PartnershipsPage';
+import {TopNominationsPage} from './pages/TopNominationsPage';
 import {
   type NominationMode,
   type PageId,
@@ -94,6 +95,7 @@ export default function App() {
           {currentPage === 'faqs' && <FaqsPage onNavigate={navigate} />}
           {currentPage === 'contact' && <ContactPage onNavigate={navigate} />}
           {currentPage === 'partnerships' && <PartnershipsPage onNavigate={navigate} />}
+          {currentPage === 'top-nominations' && <TopNominationsPage onNavigate={navigate} />}
           {isEditorialSection && (
             <EditorialSectionPage
               section={currentPage as EditorialSectionId}

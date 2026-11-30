@@ -18,6 +18,7 @@ test('parseHashToPage handles valid hashes, leading slashes, uppercase, and fall
   assert.equal(parseHashToPage('#who-we-seek'), 'who-we-seek');
   assert.equal(parseHashToPage('#selection-framework'), 'selection-framework');
   assert.equal(parseHashToPage('#xtraordinaires'), 'xtraordinaires');
+  assert.equal(parseHashToPage('#top-nominations'), 'top-nominations');
   assert.equal(parseHashToPage('#stories'), 'stories');
   assert.equal(parseHashToPage('#partnerships'), 'partnerships');
   assert.equal(parseHashToPage('#/opportunities'), 'opportunities');
@@ -34,6 +35,7 @@ test('pageToHash formats canonical hash values', () => {
   assert.equal(pageToHash('home'), '#home');
   assert.equal(pageToHash('about'), '#about');
   assert.equal(pageToHash('who-we-seek'), '#who-we-seek');
+  assert.equal(pageToHash('top-nominations'), '#top-nominations');
   assert.equal(pageToHash('nominate'), '#nominate');
 });
 
@@ -45,8 +47,8 @@ test('every navigation and footer link resolves to a valid page and unique docum
     const title = getDocumentTitle(item.id);
     assert.ok(title.includes('BHARAT 101 XTRAORDINAIRES'), `Title missing brand for ${item.id}`);
   }
-  assert.equal(PRIMARY_NAV_ITEMS.length, 10);
-  assert.equal(FOOTER_QUICK_LINKS.length, 7);
+  assert.equal(PRIMARY_NAV_ITEMS.length, 11);
+  assert.equal(FOOTER_QUICK_LINKS.length, 8);
   assert.equal(FOOTER_LEGAL_LINKS.length, 3);
 });
 
